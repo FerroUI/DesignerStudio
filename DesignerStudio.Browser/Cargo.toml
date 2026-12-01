@@ -24,6 +24,6 @@ path = "program.rs"
 designer-studio = { path = "../FerroUI/samples/DesignerStudio", default-features = false }
 ferroui-base = { workspace = true }
 ferroui-controls = { workspace = true }
-ferroui-browser = { workspace = true }
+ferroui-browser = { workspace = true, features = ["skia"] }
 ferroui-fonts-inter = { workspace = true }
 wasm-bindgen = { workspace = true }

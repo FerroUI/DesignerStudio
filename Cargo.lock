@@ -138,9 +138,9 @@ dependencies = [
 
 [[package]]
 name = "crc32fast"
-version = "1.5.2"
+version = "1.5.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "01a7799fd6b852db0e61728dde9a204c423b44d689dbd432522543614b490e78"
+checksum = "fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945"
 dependencies = [
  "cfg-if",
 ]
@@ -162,7 +162,7 @@ checksum = "7cd812cc2bc1d69d4764bd80df88b4317eaef9e773c75226407d9bc0876b211c"
 
 [[package]]
 name = "designer-studio"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -208,9 +208,9 @@ dependencies = [
 
 [[package]]
 name = "either"
-version = "1.18.0"
+version = "1.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "252afb9ae5eaa683babdc6a068b3f5726eb19e05070c731f9b2a23a7c3e8ed34"
+checksum = "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be"
 
 [[package]]
 name = "equivalent"
@@ -220,9 +220,9 @@ checksum = "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f"
 
 [[package]]
 name = "errno"
-version = "0.3.14"
+version = "0.3.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
+checksum = "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776"
 dependencies = [
  "libc",
  "windows-sys",
@@ -230,14 +230,14 @@ dependencies = [
 
 [[package]]
 name = "ferroui-base"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "bitflags",
  "ferroui-build-scan",
+ "ferroui-ident-macros",
  "ferroui-system",
  "icu_locale_core",
  "libc",
- "paste",
  "rust_decimal",
  "rustc-hash",
  "smallvec",
@@ -247,7 +247,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-browser"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -260,19 +260,20 @@ dependencies = [
 
 [[package]]
 name = "ferroui-build"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
  "ferroui-markup-xaml-loader",
  "roxmltree",
  "serde_json",
+ "toml",
  "xamlx",
 ]
 
 [[package]]
 name = "ferroui-build-scan"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -281,7 +282,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-controls"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "bitflags",
  "ferroui-base",
@@ -294,7 +295,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-controls-color-picker"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build",
@@ -304,7 +305,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-controls-treedatagrid"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build",
@@ -316,7 +317,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -344,7 +345,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-animation"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-designer-core",
  "roxmltree",
@@ -355,7 +356,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-collaboration"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-designer-core",
  "serde",
@@ -365,7 +366,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-collaboration-host"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-designer-collaboration",
  "ferroui-designer-core",
@@ -379,7 +380,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-core"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "roxmltree",
  "serde",
@@ -387,7 +388,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-language"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-designer-core",
  "ferroui-designer-project",
@@ -397,7 +398,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-project"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-designer-core",
  "libc",
@@ -407,7 +408,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-tools"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-designer-core",
  "serde",
@@ -415,7 +416,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-dialogs"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build",
@@ -427,7 +428,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-fonts-inter"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -436,7 +437,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-harfbuzz"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -445,7 +446,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-hot-reload"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -457,8 +458,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "ferroui-ident-macros"
+version = "0.6.0"
+
+[[package]]
 name = "ferroui-inspect"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "base64",
  "ferroui-base",
@@ -469,14 +474,14 @@ dependencies = [
 
 [[package]]
 name = "ferroui-markup"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
 ]
 
 [[package]]
 name = "ferroui-markup-xaml"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -487,20 +492,22 @@ dependencies = [
 
 [[package]]
 name = "ferroui-markup-xaml-loader"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
  "ferroui-markup",
  "ferroui-markup-xaml",
+ "quote",
  "roxmltree",
+ "syn 2.0.119",
  "url",
  "xamlx",
 ]
 
 [[package]]
 name = "ferroui-mcp"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-inspect",
@@ -511,7 +518,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-media"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -519,14 +526,14 @@ dependencies = [
 
 [[package]]
 name = "ferroui-media-camera"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-media",
 ]
 
 [[package]]
 name = "ferroui-media-camera-controls"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -538,7 +545,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-media-controls"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -548,14 +555,14 @@ dependencies = [
 
 [[package]]
 name = "ferroui-media-video"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-media",
 ]
 
 [[package]]
 name = "ferroui-media-video-controls"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -566,25 +573,24 @@ dependencies = [
 
 [[package]]
 name = "ferroui-metal"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
 ]
 
 [[package]]
 name = "ferroui-opengl"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
  "ferroui-controls",
  "libc",
- "paste",
 ]
 
 [[package]]
 name = "ferroui-remote-protocol"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-system",
  "uuid",
@@ -592,7 +598,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-skia"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "cc",
  "ferroui-base",
@@ -602,18 +608,21 @@ dependencies = [
  "ferroui-vulkan",
  "skia-bindings",
  "skia-safe",
-]
-
-[[package]]
-name = "ferroui-system"
-version = "0.5.1-preview.1"
-dependencies = [
  "smallvec",
 ]
 
 [[package]]
+name = "ferroui-system"
+version = "0.6.0"
+dependencies = [
+ "icu_locale_core",
+ "smallvec",
+ "url",
+]
+
+[[package]]
 name = "ferroui-themes-winui"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build",
@@ -626,7 +635,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-treedatagrid-core"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -635,7 +644,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-vulkan"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ash",
  "ferroui-base",
@@ -643,7 +652,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-xaml-behaviors-animations"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -652,7 +661,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-xaml-interactions"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -663,7 +672,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-xaml-interactions-custom"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -676,7 +685,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-xaml-interactivity"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -697,9 +706,9 @@ dependencies = [
 
 [[package]]
 name = "filetime"
-version = "0.2.29"
+version = "0.2.30"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5c287a33c7f0a620c38e641e7f60827713987b3c0f26e8ddc9462cc69cf75759"
+checksum = "e1255e7a9f1902190d4c10a75f2f7f495d3d3ce13e9ba26e6c48683a0f4dbed7"
 dependencies = [
  "cfg-if",
  "libc",
@@ -713,9 +722,9 @@ checksum = "aedcfb3409746eddb02b9e19ebda1c3394f759a152e48ee875a0844d1b955484"
 
 [[package]]
 name = "flate2"
-version = "1.1.10"
+version = "1.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6e634e2e0ebac1ee034020da1ca582e17ffe4e0f5e985823721e168928136dcb"
+checksum = "626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4"
 dependencies = [
  "crc32fast",
  "miniz_oxide",
@@ -974,9 +983,9 @@ checksum = "47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae"
 
 [[package]]
 name = "log"
-version = "0.4.34"
+version = "0.4.35"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6"
+checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "memchr"
@@ -1049,12 +1058,6 @@ name = "once_cell"
 version = "1.21.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
-
-[[package]]
-name = "paste"
-version = "1.0.15"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57c0d7b74b563b49d38dae00a0c37d4d6de9b432382b2892f0574ddcae73fd0a"
 
 [[package]]
 name = "percent-encoding"
@@ -1176,9 +1179,9 @@ checksum = "6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d"
 
 [[package]]
 name = "rustix"
-version = "1.1.5"
+version = "1.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "891efababe418670775f199f0d233d84843c227a0949a883ce15b37c78d6629d"
+checksum = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa"
 dependencies = [
  "bitflags",
  "errno",
@@ -1195,7 +1198,7 @@ checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
 name = "sample-support"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -1718,16 +1721,16 @@ checksum = "3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc"
 
 [[package]]
 name = "xamlx"
-version = "0.5.1-preview.1"
+version = "0.6.0"
 dependencies = [
  "roxmltree",
 ]
 
 [[package]]
 name = "xattr"
-version = "1.6.1"
+version = "1.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "32e45ad4206f6d2479085147f02bc2ef834ac85886624a23575ae137c8aa8156"
+checksum = "963d6fab92d5504b971dc8bd90ca743c2575e590bc8071ea5bc571598667ae08"
 dependencies = [
  "libc",
  "rustix",
@@ -1813,9 +1816,9 @@ dependencies = [
 
 [[package]]
 name = "zlib-rs"
-version = "0.6.8"
+version = "0.6.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112"
+checksum = "aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac"
 
 [[package]]
 name = "zmij"
