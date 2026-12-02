@@ -28,6 +28,9 @@ jobs:
       check: |
         -p designer-studio-browser
       browser-package: designer-studio-browser
+      # GitHub Pages compresses with gzip only: the module is published as brotli and decoded by the
+      # loader of the page (FerroUI/docs/apps.md, "Brotli for GitHub Pages").
+      browser-brotli: true
       # The site in the runner's Chrome with FerroUI's browser harness: it loads and draws, and the
       # Preview button opens the preview without an error (no npm packages needed).
       browser-tests-setup: ''

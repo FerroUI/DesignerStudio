@@ -162,7 +162,7 @@ checksum = "7cd812cc2bc1d69d4764bd80df88b4317eaef9e773c75226407d9bc0876b211c"
 
 [[package]]
 name = "designer-studio"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -230,7 +230,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-base"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "bitflags",
  "ferroui-build-scan",
@@ -247,7 +247,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-browser"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -260,7 +260,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-build"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -273,7 +273,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-build-scan"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -282,7 +282,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-controls"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "bitflags",
  "ferroui-base",
@@ -295,7 +295,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-controls-color-picker"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build",
@@ -305,7 +305,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-controls-treedatagrid"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build",
@@ -317,7 +317,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -345,7 +345,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-animation"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-designer-core",
  "roxmltree",
@@ -356,7 +356,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-collaboration"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-designer-core",
  "serde",
@@ -366,7 +366,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-collaboration-host"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-designer-collaboration",
  "ferroui-designer-core",
@@ -380,7 +380,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-core"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "roxmltree",
  "serde",
@@ -388,7 +388,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-language"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-designer-core",
  "ferroui-designer-project",
@@ -398,7 +398,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-project"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-designer-core",
  "libc",
@@ -408,7 +408,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-designer-tools"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-designer-core",
  "serde",
@@ -416,7 +416,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-dialogs"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build",
@@ -428,7 +428,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-fonts-inter"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -437,7 +437,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-harfbuzz"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -446,7 +446,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-hot-reload"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -459,11 +459,11 @@ dependencies = [
 
 [[package]]
 name = "ferroui-ident-macros"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 
 [[package]]
 name = "ferroui-inspect"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "base64",
  "ferroui-base",
@@ -474,14 +474,14 @@ dependencies = [
 
 [[package]]
 name = "ferroui-markup"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
 ]
 
 [[package]]
 name = "ferroui-markup-xaml"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -492,7 +492,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-markup-xaml-loader"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -507,7 +507,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-mcp"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-inspect",
@@ -518,7 +518,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-media"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -526,14 +526,14 @@ dependencies = [
 
 [[package]]
 name = "ferroui-media-camera"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-media",
 ]
 
 [[package]]
 name = "ferroui-media-camera-controls"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -545,7 +545,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-media-controls"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -555,14 +555,14 @@ dependencies = [
 
 [[package]]
 name = "ferroui-media-video"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-media",
 ]
 
 [[package]]
 name = "ferroui-media-video-controls"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -573,14 +573,14 @@ dependencies = [
 
 [[package]]
 name = "ferroui-metal"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
 ]
 
 [[package]]
 name = "ferroui-opengl"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -590,7 +590,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-remote-protocol"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-system",
  "uuid",
@@ -598,7 +598,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-skia"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "cc",
  "ferroui-base",
@@ -613,7 +613,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-system"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "icu_locale_core",
  "smallvec",
@@ -622,7 +622,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-themes-winui"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build",
@@ -635,7 +635,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-treedatagrid-core"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -644,7 +644,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-vulkan"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ash",
  "ferroui-base",
@@ -652,7 +652,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-xaml-behaviors-animations"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -661,7 +661,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-xaml-interactions"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -672,7 +672,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-xaml-interactions-custom"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -685,7 +685,7 @@ dependencies = [
 
 [[package]]
 name = "ferroui-xaml-interactivity"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-build-scan",
@@ -1198,7 +1198,7 @@ checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
 name = "sample-support"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "ferroui-base",
  "ferroui-controls",
@@ -1721,7 +1721,7 @@ checksum = "3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc"
 
 [[package]]
 name = "xamlx"
-version = "0.6.0"
+version = "0.7.0-preview.1"
 dependencies = [
  "roxmltree",
 ]
