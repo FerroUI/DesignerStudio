@@ -374,6 +374,7 @@ dependencies = [
  "ferroui-base",
  "ferroui-controls",
  "ferroui-opengl",
+ "js-sys",
  "url",
  "wasm-bindgen",
 ]
